@@ -11,3 +11,4 @@ var errors = generator.errors;
 
 throw errors.Failed.
 
+```
